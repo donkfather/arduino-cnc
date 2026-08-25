@@ -1,0 +1,32 @@
+{
+  "buildings": [
+    {
+      "id": 1,
+      "name": "Building 1",
+      "axis": "Y",
+      "feed": 50.0,
+      "stage_mm": 10.0,
+      "roof_engage_mm": 0,
+      "levels": [
+        {
+          "id": 1,
+          "name": "Level 1",
+          "open_mm": 80.0,
+          "engage_mm": null
+        },
+        {
+          "id": 2,
+          "name": "Level 2",
+          "open_mm": 55.0,
+          "engage_mm": 50.0
+        },
+        {
+          "id": 3,
+          "name": "Level 3",
+          "open_mm": 30.0,
+          "engage_mm": 25.0
+        }
+      ]
+    }
+  ]
+}

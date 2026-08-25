@@ -1,0 +1,12 @@
+services:
+  bridge:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      SERIAL_URL: socket://host.docker.internal:9600
+      PRESETS_FILE: /app/presets.json
+    volumes:
+      - ./presets.json:/app/presets.json
+      - ./static:/app/static
+    restart: unless-stopped
